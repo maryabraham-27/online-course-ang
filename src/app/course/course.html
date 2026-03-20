@@ -1,0 +1,16 @@
+<br>  
+  <div class="container d-flex justify-content-around flex-wrap gap-4">
+@for (item of course; track item.id) {
+<div class="card" style="width: 18rem;">
+  <img src="{{item.image}}" class="card-img-top" style="height: 200px; object-fit: cover;" alt="...">
+  <div class="card-body" style="display: flex; flex-direction: column; flex-grow: 1;">
+    <h5 class="card-title">{{item.title}}</h5>
+    <p class="card-text">{{item.description}}</p>
+    <a href="#" class="btn btn-primary" style="margin-top: auto;">Learn more</a>
+  </div>
+</div>
+} @empty {
+<li>There are no items.</li>
+}
+</div>
+<br>
